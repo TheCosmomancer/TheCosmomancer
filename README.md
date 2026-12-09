@@ -5,7 +5,9 @@ I'm Farbod Khalili Khoshehmehr (known as Cosmomancer on the internet). I'm a CS 
   
 ## Know-hows
 <div align="center">
+<a href="https://skillicons.dev/">
 <img src="https://skillicons.dev/icons?i=python,linux,nix,django,html,css,js,tailwind,cpp,rust,github,git,docker,latex&perline=7&theme=dark" alt="tech stack icons">
+</a>
 </div>
 
 ## Contact me
