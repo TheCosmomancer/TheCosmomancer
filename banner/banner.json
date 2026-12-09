@@ -1,0 +1,16 @@
+{
+  "prompt": "cosmomancer@github:~$",
+  "lines": [
+    { "text": "    ⠀⠀⠀⠀⠀⠀⢼⣿⣄⠀⠀⠀⠹⣿⣷⡀⠀⣠⣿⡧⠀⠀⠀⠀⠀⠀  cosmomancer@github ~", "accent": true },
+    { "text": "    ⠀⠀⠀⠀⠀⠀⠈⢿⣿⣆⠀⠀⠀⠘⣿⣿⣴⣿⡿⠁⠀⠀⠀⠀⠀⠀   System        NixOS", "accent": true },
+    { "text": "    ⠀⠀⠀⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡜⢿⣿⣟⠀⠀⠀⢀⡄⠀⠀⠀   Kernel        Linux", "accent": true },
+    { "text": "    ⠀⠀⠀⠉⠉⠉⠉⣩⣭⡭⠉⠉⠉⠉⠉⠈⢿⣿⣆⠀⢠⣿⣿⠂⠀⠀   CPU           Brain(R) SmartAss(TM) Ultra 9", "accent": true },
+    { "text": "    ⠀⠀⠀⠀⠀⠀⣼⣿⡟⠀⠀⠀⠀⠀⠀⠀⠀⢻⡟⣡⣿⣿⠃⠀⠀⠀   Uptime        Since 2024", "accent": true },
+    { "text": "    ⢸⣿⣿⣿⣿⣿⣿⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣰⣿⣿⣿⣿⣿⣿⡇   Shell         zsh", "accent": true },
+    { "text": "    ⠀⠀⠀⢠⣿⣿⢋⣼⣧⠀⠀⠀⠀⠀⠀⠀⠀⣼⣿⡟⠀⠀⠀⠀⠀⠀   Terminal      Ghostty", "accent": true },
+    { "text": "    ⠀⠀⠠⣿⣿⠃⠀⠹⣿⣷⡀⣀⣀⣀⣀⣀⣚⣛⣋⣀⣀⣀⣀⠀⠀⠀   Desktop       Hyprland (Wayland)", "accent": true },
+    { "text": "    ⠀⠀⠀⠘⠁⠀⠀⠀⣽⣿⣷⡜⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠃⠀⠀⠀   Editor        Micro", "accent": true },
+    { "text": "    ⠀⠀⠀⠀⠀⠀⢀⣾⣿⠟⣿⣿⡄⠀⠀⠀⠹⣿⣷⡀⠀⠀⠀⠀⠀⠀   Theme         dark (always)", "accent": true },
+    { "text": "    ⠀⠀⠀⠀⠀⠀⢺⣿⠋⠀⠈⢿⣿⣆⠀⠀⠀⠙⣿⡗⠀⠀⠀⠀⠀⠀   Font          JetBrains Mono Nerd Font", "accent": true }
+  ]
+}
